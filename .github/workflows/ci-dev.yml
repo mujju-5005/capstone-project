@@ -71,11 +71,11 @@ jobs:
       # DOWNLOAD TERRAFORM STATE
       ############################################################
 
-      - name: Download Terraform State
-        run: |
-          aws s3 cp \
-            s3://terraform-remote-backend-july-batch-fctp-v7/frontend/webapp/dev/terraform.tfstate \
-            terraform.tfstate
+  - name: Download Terraform State
+  run: |
+    aws s3 cp \
+      s3://mujammil-bucket-11/frontend/webapp/dev/terraform.tfstate \
+      terraform.tfstate
 
       ############################################################
       # LOAD TERRAFORM OUTPUTS
